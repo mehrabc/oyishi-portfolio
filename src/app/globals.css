@@ -5,7 +5,97 @@
   --foreground: #171717;
 }
 
-@theme inline {
+.workSans {
+  font-family: var(--font-work-sans);
+}
+
+.cursor-none {
+  cursor: none;
+}
+
+@theme {
+  --breakpoint-iphone: 727px;
+  --drop-shadow-glow: [ "0 0px 20px rgba(255,255, 255, 0.35)",
+    "0 0px 65px rgba(255, 255,255, 0.2)"
+    ];
+  --animate-bounce-slow: bounce-slow 1.8s infinite;
+
+  @keyframes bounce-slow {
+
+    0%,
+    100% {
+      transform: translateY(-25%);
+      animation-timing-function: cubic-bezier(0.5, 0, 0.75, 1);
+    }
+
+    50% {
+      transform: none;
+      animation-timing-function: cubic-bezier(0.25, 0, 0.5, 1);
+    }
+  }
+
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
+
+.animate-scroll-reverse {
+  animation: scroll-reverse 20s linear infinite;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOutUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation-name: fadeInUp;
+}
+
+
+
+
+/* @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -17,10 +107,4 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+} */
