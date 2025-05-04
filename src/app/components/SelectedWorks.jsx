@@ -81,8 +81,7 @@ export default function SelectedWorks() {
                                 alt={item.name}
                                 width={802}
                                 height={490}
-                                className="object-contain w-full h-full rounded-xl transition-all duration-1000 ease-in-out hover:rotate-x-[50deg] hover:rotate-z-[10deg] hover:scale-95  xl:hover:scale-[85%]
-//       cursor-pointer active:scale-75"
+                                className="object-contain w-full h-full rounded-xl transition-all duration-500 ease-in-out hover:scale-110 cursor-pointer active:scale-75"
                             />
                         </motion.div>
 
