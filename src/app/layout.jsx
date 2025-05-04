@@ -1,16 +1,7 @@
-import { Geist, Geist_Mono } from "next/font/google";
+
 import "./globals.css";
 import NavBar from "./components/NavBar";
 import { Work_Sans } from "next/font/google";
-// const geistSans = Geist({
-//   variable: "--font-geist-sans",
-//   subsets: ["latin"],
-// });
-
-// const geistMono = Geist_Mono({
-//   variable: "--font-geist-mono",
-//   subsets: ["latin"],
-// });
 
 const workSans = Work_Sans({
   subsets: ['latin'],
@@ -32,7 +23,9 @@ export default function RootLayout({ children }) {
         className={`workSans antialiased scroll-smooth iphone:mx-9 lg:mx-20 mx-3 `}
       >
         <NavBar />
+
         {children}
+
       </body>
     </html>
   );

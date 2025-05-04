@@ -13,12 +13,50 @@
   cursor: none;
 }
 
+@keyframes fade-in {
+  from {
+    filter: blur(20px);
+  }
+
+  to {
+    filter: blur(2px);
+  }
+}
+
+.heroElement {
+
+  animation: fade-in linear;
+  animation-timeline: view();
+  animation-range: cover;
+}
+
+/* @keyframes blurScroll {
+  from {
+    opacity: 0.5;
+    scale: 0.7;
+    left: 200px;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+    left: 0px;
+  }
+}
+
+.heroElement {
+  animation: blurScroll 1.1s linear;
+
+} */
+
+
 @theme {
   --breakpoint-iphone: 727px;
   --drop-shadow-glow: [ "0 0px 20px rgba(255,255, 255, 0.35)",
     "0 0px 65px rgba(255, 255,255, 0.2)"
     ];
   --animate-bounce-slow: bounce-slow 1.8s infinite;
+  --rotate-x-40: rotateX(40deg);
 
   @keyframes bounce-slow {
 

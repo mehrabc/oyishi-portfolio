@@ -1,4 +1,7 @@
-import Image from "next/image"
+'use client';
+import { useRef } from 'react';
+import { motion, useInView } from 'framer-motion';
+import Image from 'next/image';
 
 const experiences = [
     {
@@ -41,37 +44,87 @@ const experiences = [
         employmentStatus: "November 2024"
     },
 ]
+
+const containerVariants = {
+    hidden: {},
+    visible: {
+        transition: {
+            staggerChildren: 0.3,
+        },
+    },
+};
+
+const cardVariants = {
+    hidden: { opacity: 0, y: 40 },
+    visible: {
+        opacity: 1,
+        y: 0,
+        transition: {
+            duration: 0.6,
+            ease: 'easeOut',
+        },
+    },
+};
+
 const WorkExperiences = () => {
+    const sectionRef = useRef(null);
+    const isInView = useInView(sectionRef, { once: false, margin: '-100px' });
+
     return (
-        <section id="experience" className="flex flex-col items-start justify-between w-full mb-10 iphone:mb-20  ">
-            <h3 className="text-[#BBB0B0] text-lg iphone:text-3xl xl:text-[40px] mb-10 iphone:mb-20">My <span className="text-[#BBB0B0]">Experiences</span></h3>
-            <section className="flex flex-col  items-start gap-10 iphone:gap-[60px] w-full">
+        <section
+            id="experience"
+            className="flex flex-col items-start justify-between w-full mb-10 iphone:mb-20"
+            ref={sectionRef}
+        >
+            <motion.h3
+                className="text-[#BBB0B0] text-lg iphone:text-3xl xl:text-[40px] mb-10 iphone:mb-20"
+                initial="hidden"
+                animate={isInView ? 'visible' : 'hidden'}
+                variants={cardVariants}
+            >
+                My <span className="text-[#BBB0B0]">Experiences</span>
+            </motion.h3>
+
+            <motion.section
+                className="flex flex-col items-start gap-10 iphone:gap-[60px] w-full"
+                variants={containerVariants}
+                initial="hidden"
+                animate={isInView ? 'visible' : 'hidden'}
+            >
                 {experiences.map((item, index) => (
-                    <div key={index} className="flex flex-col iphone:flex-row lg:gap-14 iphone:gap-4 px-8 odd:border-l odd:border-[#FF6B35] even:border-r even:border-[#FF6B35] min-w-full justify-between">
+                    <motion.div
+                        key={index}
+                        variants={cardVariants}
+                        className="flex flex-col iphone:flex-row lg:gap-14 iphone:gap-4 px-8 odd:border-l odd:border-[#FF6B35] even:border-r even:border-[#FF6B35] min-w-full justify-between"
+                    >
                         <div className="flex flex-col gap-3.5 items-start order-2 iphone:order-1 iphone:max-w-[165px]">
                             <Image
                                 src={`/company_logo/${item.icon}_company_logo.png`}
                                 width={165}
                                 height={164}
                                 alt={`${item.company} logo`}
-                                className="object-cover iphone:max-w-[165px]" />
+                                className="object-cover iphone:max-w-[165px]"
+                            />
                             <span className="text-[#BBB0B0] text-xl iphone:text-2xl font-semibold">{item.company}</span>
                         </div>
+
                         <div className="flex flex-col gap-4 order-3 iphone:order-2 text-white max-w-[595px]">
-                            <h4 className=" text-xl iphone:text-2xl font-semibold">{item.position}</h4>
+                            <h4 className="text-xl iphone:text-2xl font-semibold">{item.position}</h4>
                             <ul className="list-disc text-base font-normal px-8 text-justify">
-                                {item.workDescription.map((description, index) => (
-                                    <li key={index}>{description}</li>
+                                {item.workDescription.map((desc, i) => (
+                                    <li key={i}>{desc}</li>
                                 ))}
                             </ul>
                         </div>
-                        <span className="text-base text-white font-normal order-1 iphone:order-3 iphone:ml-auto">{item.employmentDate} - {item.employmentStatus}</span>
-                    </div>
+
+                        <span className="text-base text-white font-normal order-1 iphone:order-3 iphone:ml-auto">
+                            {item.employmentDate} - {item.employmentStatus}
+                        </span>
+                    </motion.div>
                 ))}
-
-            </section>
+            </motion.section>
         </section>
-    )
-}
+    );
+};
 
-export default WorkExperiences
+export default WorkExperiences;

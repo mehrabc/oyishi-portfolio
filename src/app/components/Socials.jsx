@@ -23,7 +23,7 @@ const Socials = ({ text }) => {
         <motion.div className="flex flex-col  text-[#E3E4E68C]">
             {text !== "hide" && (
                 <>
-                    <h3 className="mb-2 text-2xl iphone:text-[56px] leading-normal font-semibold">Get <span className="text-white">in Touch.</span></h3>
+                    <h3 className="mb-2 text-2xl iphone:text-[56px] leading-normal font-semibold text-center">Get <span className="text-white">in Touch.</span></h3>
                     <span className="text-[10px] iphone:text-lg font-light text-center mb-6 iphone:mb-12">So that we can talk more about...</span>
                 </>
             )}

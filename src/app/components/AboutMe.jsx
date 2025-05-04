@@ -10,7 +10,7 @@ const AboutMe = () => {
                 "> ABOUT ME</span></h4>
                 <p className="text-base iphone:text-xl lg:text-2xl xl:text-[32px] xl:leading-normal text-[#E3E4E6]">
                     Hey, I'm a curious nerd with a passion for learning and a love for crafting seamless user
-                    experiences. As a <span className="text-white font-semibold">UI designer and UX researcher and Computer Science (CSE) graduate,</span>
+                    experiences. As a <span className="text-white font-semibold">UI designer and UX researcher and Computer Science (CSE) graduate, </span>
                     I’m always diving deep into what makes digital products intuitive and delightful. When
                     I'm not geeking out over design systems or user flows, you'll probably find me <span className="text-white font-semibold">Traveling
                         To New Places, Soaking In Different Cultures, Or Vibing To Good Music.</span> Big fan of
