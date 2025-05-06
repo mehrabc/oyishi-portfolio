@@ -1,44 +1,10 @@
-import Image from "next/image";
-import { ChevronDown, ChevronDownIcon, Dribbble, Linkedin, Mail } from 'lucide-react';
 import SeamlessLogoMarquee from "./components/SeamlessLogoMarquee";
-import CompanyLogos from "./components/CompanyLogos";
 import SelectedWorks from "./components/SelectedWorks";
 import WorkExperiences from "./components/WorkExperiences";
 import AboutMe from "./components/AboutMe";
 import Socials from "./components/Socials";
 import HeroSection from "./components/HeroSection";
 import Link from "next/link";
-
-const companyLogos = [
-  {
-    name: 'movetact',
-    mobileWidth: 'w-[60.5px]',
-    mobileHeight: 'h-[66.52px]',
-    desktopWidth: 'sm:w-[152px]',
-    desktopHeight: 'sm:h-[140px]'
-  },
-  {
-    name: 'urel',
-    mobileWidth: 'w-[80.77px]',
-    mobileHeight: 'h-[66.32px]',
-    desktopWidth: 'sm:w-[213px]',
-    desktopHeight: 'sm:h-[140px]'
-  },
-  {
-    name: 'mantled',
-    mobileWidth: 'w-[122.97px]',
-    mobileHeight: 'h-[42.66px]',
-    desktopWidth: 'sm:w-[340px]',
-    desktopHeight: 'sm:h-[68.19px]'
-  },
-  {
-    name: 'karma',
-    mobileWidth: 'w-[84.1px]',
-    mobileHeight: 'h-[59.79px]',
-    desktopWidth: 'sm:w-[223px]',
-    desktopHeight: 'sm:h-[120px]'
-  }
-];
 
 export default function Home() {
   return (
@@ -52,12 +18,11 @@ export default function Home() {
       <section className="flex flex-col w-full mb-10 iphone:mb-20">
         <p className="mb-6 iphone:mb-10 text-lg iphone:text-[40px] leading-normal font-normal text-[#BBB0B0]">Some of the <span className="text-white">Brands and Companies</span> I've collaborated with</p>
         <SeamlessLogoMarquee />
-        {/* <CompanyLogos /> */}
       </section>
       <SelectedWorks />
       <WorkExperiences />
       <AboutMe />
-      <Socials />
+      <Socials devDetails={"show"} />
     </main>
   );
 }

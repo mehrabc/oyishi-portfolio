@@ -64,7 +64,7 @@ export default function SelectedWorks() {
 
     return (
         <>
-            <div className="flex flex-col gap-24 relative z-10">
+            <div className="flex flex-col gap-24 relative z-10 iphone:mb-44 mb-16">
                 {works.map((item, index) => (
                     <div
                         key={index}
@@ -92,7 +92,7 @@ export default function SelectedWorks() {
                             <Link
                                 href={item.link || "#"}
                                 rel="noopener noreferrer" target="_blank"
-                                className="bg-[#FF6B35] text-white px-6 py-2 rounded text-xs hover:scale-105 transition"
+                                className="bg-[#FF6B35] text-white px-6 py-2 rounded text-xs hover:scale-105 transition self-center iphone:self-start"
                             >
                                 {item.link ? "CASE STUDY" : "COMING SOON"} <ArrowRight className="inline ml-2" size={14} />
                             </Link>
@@ -109,14 +109,11 @@ export default function SelectedWorks() {
                         className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center"
                         onClick={() => setActiveIndex(null)}
                         initial={{
-                            opacity: 0, rotateX: "50deg",
-                            rotateZ: "10deg",
-                            scale: 0.8
+                            opacity: 0,
+
                         }}
                         animate={{
-                            opacity: 1, rotateX: "0deg",
-                            rotateZ: "0deg",
-                            scale: 1
+                            opacity: 1,
                         }}
 
                         transition={{ delay: 0.2, ease: "circInOut" }}

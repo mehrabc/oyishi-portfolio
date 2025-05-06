@@ -6,6 +6,9 @@ const variants = {
     visible: { opacity: 1, x: 0, filter: "blur(0px)" }
 }
 const textParts = [
+    { text: "Hi, ", isOrange: false },
+    { text: "I am ", isOrange: false, },
+    { text: "Anika Alam Oyishi", isOrange: true, spacing: true, lineBreakAfter: true },
     { text: "My work ", isOrange: false },
     { text: "focuses on ", isOrange: false },
     { text: "crafting ", isOrange: false },
@@ -33,24 +36,21 @@ const HeroSection = () => {
                 const isOrange = typeof part === 'string' ? false : part.isOrange
                 const lineBreakBefore = typeof part === 'string' ? false : part.lineBreakBefore
                 const lineBreakAfter = typeof part === 'string' ? false : part.lineBreakAfter
-
+                const spacing = typeof part === 'string' ? false : part.spacing
                 return (
                     <React.Fragment key={index}
                     >
 
 
                         {lineBreakBefore && <br />}
-                        {console.log(index == 0)}
                         <MotionDiv
                             variants={variants}
-                            className={`${isOrange ? "text-[#FF6B35]" : ""} inline-block`}
-                            // initial={{ opacity: 0, filter: "blur(4px)", y: -120 }}
-                            // animate={{ opacity: 1, filter: "blur(0px)", y: 0 }}
+                            className={`${isOrange ? "text-[#FF6B35]" : ""} ${spacing ? "mb-6" : ""} inline-block`}
                             initial="hidden"
                             animate="visible"
                             transition={{
                                 duration: index == 0 ? 0.2 : 0.5,
-                                delay: index * 0.15, // Stagger the animation
+                                delay: index * 0.15,
                                 ease: "easeOut"
                             }}
                             style={{ whiteSpace: 'pre' }}
