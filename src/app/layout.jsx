@@ -16,6 +16,7 @@ export const metadata = {
   icons: {
     icon: "/favico.ico",
   },
+  metadataBase: new URL("https://anikadoesux.vercel.app"),
   openGraph: {
     title: "Anika's Portfolio",
     description: "Professional UI/UX designer portfolio by Anika Alam Oyishi.",

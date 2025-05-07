@@ -60,46 +60,8 @@ function LogoItem({ name }) {
                 fill
                 className="object-contain"
                 priority
+                sizes="(min-width: 640px) 208px, 112px"
             />
         </div>
     );
 }
-
-// const fullLogoList = [...logos, ...logos, ...logos]; // repeat for seamless flow
-
-// export default function SeamlessLogoMarquee() {
-//     const containerRef = useRef();
-//     const translateX = useRef(0);
-
-//     useAnimationFrame((t, delta) => {
-//         const container = containerRef.current;
-//         if (container) {
-//             translateX.current -= 0.05 * delta; // speed
-//             if (translateX.current < -container.scrollWidth / 3) {
-//                 translateX.current = 0; // reset
-//             }
-//             container.style.transform = `translateX(${translateX.current}px)`;
-//         }
-//     });
-
-//     return (
-//         <div className="overflow-hidden w-full py-8">
-//             <div ref={containerRef} className="flex gap-10 w-max">
-//                 {fullLogoList.map((name, idx) => (
-//                     <div
-//                         key={idx}
-//                         className="relative w-28 h-20 sm:w-52 sm:h-36 flex-shrink-0"
-//                     >
-//                         <Image
-//                             src={`/company_logo/${name}_company_logo.png`}
-//                             alt={`${name} logo`}
-//                             fill
-//                             className="object-contain"
-//                             priority
-//                         />
-//                     </div>
-//                 ))}
-//             </div>
-//         </div>
-//     );
-// }
