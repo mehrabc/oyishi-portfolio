@@ -5,8 +5,8 @@ import Image from 'next/image';
 
 const experiences = [
     {
-        icon: "bdCalling",
-        company: "bdCalling IT Ltd.",
+        icon: "sta",
+        company: "Spark Tech Agency",
         position: "Ux Ui Designer",
         workDescription: [
             "Led UX research and interface design for multiple digital products,ensuring intuitive and user-centered experiences.",
@@ -18,8 +18,8 @@ const experiences = [
         employmentStatus: "Present"
     },
     {
-        icon: "bdCalling",
-        company: "bdCalling IT Ltd.",
+        icon: "sta",
+        company: "Spark Tech Agency",
         position: "Jr. Ux Ui Designer",
         workDescription: [
             "Designed user-friendly interfaces by closely collaborating with clients and internal teams.",

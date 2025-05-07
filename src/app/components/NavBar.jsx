@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import DownloadPDF from './DownloadPDF';
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false)
     const [selectedMenuItem, setSelectedMenuItem] = useState("")
@@ -103,7 +104,7 @@ const Navbar = () => {
                         </span>
                     </Link>
                 ))}
-                <DownloadButton />
+                {/* <DownloadButton /> */} <DownloadPDF />
             </div>
 
             {/* Mobile Menu */}
@@ -134,7 +135,7 @@ const Navbar = () => {
                         ))}
 
                         <motion.div variants={itemVariants}>
-                            <DownloadButton />
+                            {/* <DownloadButton /> */} <DownloadPDF />
                         </motion.div>
                     </motion.div>
                 )}
