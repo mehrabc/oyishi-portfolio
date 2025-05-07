@@ -9,8 +9,6 @@ const ratelimit = new Ratelimit({
 });
 
 export async function POST(request) {
-    console.log("Consoling IP 1:", request.headers.get("x-forwarded-for")?.split(',')[0]?.trim());
-    console.log("Consoling IP 2:", request.ip);
     const identifier = request.headers.get("x-forwarded-for")?.split(',')[0]?.trim() || "unknown";
     const success = await ratelimit.limit(identifier);
 
@@ -26,9 +24,6 @@ export async function POST(request) {
         const response = await fetch(pdfUrl);
 
         if (!response) throw new Error('Failed to fetch PDF');
-
-        // res.setHeader('Content-Type', 'application/pdf');
-        // res.setHeader('Content-Disposition', 'attachment; filename="Anika-Alam-Oyishi-CV.pdf');
 
         const pdfBuffer = await response.arrayBuffer();
         return new NextResponse(Buffer.from(pdfBuffer), {

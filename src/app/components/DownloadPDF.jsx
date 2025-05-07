@@ -20,6 +20,7 @@ const DownloadPDF = () => {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
+                    'X-Download-PDF': 'true'
                 },
             });
             if (!response.ok) {
@@ -35,6 +36,7 @@ const DownloadPDF = () => {
             link.href = url;
             link.download = 'Anika-Alam-Oyishi-CV.pdf';
             document.body.appendChild(link);
+            link.click();
             window.URL.revokeObjectURL(url);
         } catch (err) {
             setError(err.message);
