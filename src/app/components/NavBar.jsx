@@ -145,39 +145,4 @@ const Navbar = () => {
     );
 };
 
-
-const DownloadButton = () => (
-    <button
-        className="px-6 py-3.5 border border-[#FF6B35] text-[#FF6B35] rounded-sm cursor-pointer
-      relative overflow-hidden transition-all duration-500
-      hover:text-white hover:border-white
-      before:absolute before:-top-[50%] before:-left-[50%] before:w-[200%] before:h-[200%] 
-      before:bg-[conic-gradient(transparent,transparent,transparent,rgba(255,107,53,0.3))]
-      before:transition-all before:duration-700 before:opacity-0 before:rotate-[-45deg]
-      hover:before:opacity-100 hover:before:rotate-[135deg] hover:before:translate-y-[100%]
-      after:absolute after:inset-0 after:bg-[#FF6B35]/0 after:transition-all after:duration-300
-      hover:after:bg-[#FF6B35]/10
-      active:after:bg-[#FF6B35]/20
-      transform hover:scale-[1.02] hover:shadow-[0_0_15px_rgba(255,255,255,0.3)]"
-    >
-        Download CV
-    </button>
-);
-
-
-{/* <button 
-  className="px-6 py-3.5 border border-[#FF6B35] text-[#FF6B35] rounded-sm cursor-pointer
-    relative overflow-hidden transition-all duration-500
-    hover:text-white hover:border-white
-    before:absolute before:-top-[50%] before:-left-[50%] before:w-[200%] before:h-[200%] 
-    before:bg-[conic-gradient(transparent,transparent,transparent,rgba(255,107,53,0.3))]
-    before:transition-all before:duration-700 before:opacity-0 before:rotate-[-45deg]
-    hover:before:opacity-100 hover:before:rotate-[135deg] hover:before:translate-y-[100%]
-    after:absolute after:inset-0 after:bg-[#FF6B35]/0 after:transition-all after:duration-300
-    hover:after:bg-[#FF6B35]/10
-    active:after:bg-[#FF6B35]/20
-    transform hover:scale-[1.02] hover:shadow-[0_0_15px_rgba(255,255,255,0.3)]"
->
-  Download CV
-</button> */}
 export default Navbar;

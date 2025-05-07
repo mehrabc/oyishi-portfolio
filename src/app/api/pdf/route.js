@@ -5,12 +5,12 @@ import { NextResponse } from 'next/server';
 //Creating a rate limiter
 const ratelimit = new Ratelimit({
     redis: Redis.fromEnv(),
-    limiter: Ratelimit.slidingWindow(5, "1800s"),
+    limiter: Ratelimit.slidingWindow(8, "1800s"),
 });
 
 export async function POST(request) {
     const identifier = request.headers.get("x-forwarded-for")?.split(',')[0]?.trim() || "unknown";
-    const success = await ratelimit.limit(identifier);
+    const { success } = await ratelimit.limit(identifier);
 
     if (!success) {
         return NextResponse.json(
