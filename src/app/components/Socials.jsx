@@ -34,7 +34,7 @@ const Socials = ({ text, devDetails }) => {
                     animate={{ y: 0, opacity: 1, scale: 1 }}
                     transition={{ delay: 0.8, duration: 0.2, type: "spring", stiffness: 50 }}
                 >
-                    <Link rel="noopener noreferrer" target="_blank" href={"mailto:anikaoyishi24.s@gmail.com"}><Mail size={48} fill="#BBB0B0" stroke='black' className="stroke-1 w-[24px] h-[24px] iphone:w-[48px] iphone:h-[48px] hover:[filter:drop-shadow(0_0_10px_rgba(255,255,255,0.35))_drop-shadow(0_0_20px_rgba(255,255,255,0.2))] hover:stroke-white/60 hover:fill-blue-400 transition-all duration-700" /></Link>
+                    <Link rel="noopener noreferrer" target="_blank" href="https://mail.google.com/mail/?view=cm&fs=1&to=anikaoyishi24.s@gmail.com&su=Portfolio Inquiry&body=Hello, I came across your portfolio and..."><Mail size={48} fill="#BBB0B0" stroke='black' className="stroke-1 w-[24px] h-[24px] iphone:w-[48px] iphone:h-[48px] hover:[filter:drop-shadow(0_0_10px_rgba(255,255,255,0.35))_drop-shadow(0_0_20px_rgba(255,255,255,0.2))] hover:stroke-white/60 hover:fill-blue-400 transition-all duration-700" /></Link>
                 </motion.div>
                 <motion.div
                     initial={{ y: 250, opacity: 0, scale: 0 }}

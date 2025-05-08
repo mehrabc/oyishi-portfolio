@@ -108,11 +108,11 @@ const WorkExperiences = () => {
                             <span className="text-[#BBB0B0] text-xl iphone:text-2xl font-semibold">{item.company}</span>
                         </div>
 
-                        <div className="flex flex-col gap-4 order-3 iphone:order-2 text-white max-w-[595px]">
+                        <div className="flex flex-col gap-4 order-3 iphone:order-2 text-white ">
                             <h4 className="text-xl iphone:text-2xl font-semibold">{item.position}</h4>
                             <ul className="list-disc text-base font-normal px-8 text-justify">
                                 {item.workDescription.map((desc, i) => (
-                                    <li key={i}>{desc}</li>
+                                    <li className="mb-1" key={i}>{desc}</li>
                                 ))}
                             </ul>
                         </div>
