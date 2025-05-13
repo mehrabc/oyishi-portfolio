@@ -26,6 +26,7 @@ const AboutMe = () => {
 
                         initial={{ y: 50, opacity: 0, filter: "blur(4px)" }}
                         whileInView={{ y: 0, opacity: 1, filter: "blur(0px)" }}
+                        viewport={{ once: true }}
                         transition={{ delay: 0.15 * index, duration: 1.2, ease: "easeIn" }}
                         className="iphone:nth-[1]:row-span-2 iphone:self-center "
                         key={index}>
