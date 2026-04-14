@@ -30,7 +30,7 @@ export async function POST(request) {
             status: 200,
             headers: new Headers({
                 'Content-Type': 'application/pdf',
-                'Content-Disposition': 'attachment; filename="Anika-Alam-Oyishi-CV.pdf"',
+                'Content-Disposition': 'attachment; filename="Anika Alam Oyishi-UXUI.pdf"',
             }),
         });
     } catch (error) {
