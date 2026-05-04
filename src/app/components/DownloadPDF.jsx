@@ -49,14 +49,14 @@ const DownloadPDF = () => {
     };;
 
     return (
-        <div className="relative inline-block">
+        <div className="relative inline-block ">
             {/* Button Container - now separate from popup */}
             <div className="relative">
                 <motion.button
                     ref={buttonRef}
                     onClick={handleDownload}
                     disabled={loading}
-                    className={`px-6 py-3.5 border border-[#FF6B35] text-[#FF6B35] rounded-sm cursor-pointer
+                    className={`px-6 py-3.5 border border-[#FF6B35]  text-[#FF6B35] rounded-full cursor-pointer
                         relative overflow-hidden transition-all duration-500
                         hover:text-white hover:border-white
                         before:absolute before:-top-[50%] before:-left-[50%] before:w-[200%] before:h-[200%] 

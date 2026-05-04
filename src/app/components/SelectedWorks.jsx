@@ -96,7 +96,7 @@ export default function SelectedWorks() {
                             <Link
                                 href={item.link || "#"}
                                 rel="noopener noreferrer" target="_blank"
-                                className="bg-[#FF6B35] text-white px-6 py-2 rounded text-xs hover:scale-105 transition self-center iphone:self-start"
+                                className="bg-[#FF6B35] text-white px-6 py-2 rounded-full text-xs hover:scale-105 transition self-center iphone:self-start"
                             >
                                 {item.link ? "CASE STUDY" : "COMING SOON"} <ArrowRight className="inline ml-2" size={14} />
                             </Link>
