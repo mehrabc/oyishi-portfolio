@@ -64,7 +64,11 @@ export default function SelectedWorks() {
 
     return (
         <>
-            <div className="flex flex-col gap-24 relative z-10 iphone:mb-44 mb-16">
+
+            <div className="flex flex-col gap-24 relative z-10 iphone:mb-44 ">
+                <h2 className="text-[#BBB0B0] text-lg iphone:text-3xl xl:text-[40px]  text-left">
+                    Selected works
+                </h2>
                 {works.map((item, index) => (
                     <div
                         key={index}

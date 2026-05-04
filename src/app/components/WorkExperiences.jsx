@@ -5,6 +5,19 @@ import Image from 'next/image';
 
 const experiences = [
     {
+        icon: "rd",
+        company: "RootDevs",
+        position: "Senior Ui Ux Designer",
+        workDescription: [
+            "Led UX direction across products, shaping user journeys and influencing key product decisions.",
+            "Built reusable components and workflows to ensure consistency and speed across projects.",
+            "Partnered with PMs and developers to solve complex UX challenges and align user needs with business goals.",
+            "Led a team in executing a large-scale product with strong coordination and delivery focus."
+        ],
+        employmentDate: "August 2025",
+        employmentStatus: "Present"
+    },
+    {
         icon: "sta",
         company: "Spark Tech Agency",
         position: "Ux Ui Designer",
@@ -15,7 +28,7 @@ const experiences = [
             "Maintained high design standards and aligned user needs with business goals across all projects."
         ],
         employmentDate: "March 2025",
-        employmentStatus: "Present"
+        employmentStatus: "August 2025"
     },
     {
         icon: "sta",
@@ -97,9 +110,9 @@ const WorkExperiences = () => {
                         variants={cardVariants}
                         className="flex flex-col iphone:flex-row lg:gap-14 iphone:gap-4 px-8 odd:border-l odd:border-[#FF6B35] even:border-r even:border-[#FF6B35] min-w-full justify-between"
                     >
-                        <div className="flex flex-col gap-3.5 items-start order-2 iphone:order-1 iphone:max-w-[165px]">
+                        <div className="flex flex-col gap-3.5 justify-center items-center order-2 iphone:order-1 iphone:max-w-[165px]">
                             <Image
-                                src={`/company_logo/${item.icon}_company_logo.png`}
+                                src={`${item.icon === 'rd' ? '/company_logo/rd_company_logo.svg' : `/company_logo/${item.icon}_company_logo.png`}`}
                                 width={165}
                                 height={164}
                                 alt={`${item.company} logo`}

@@ -7,20 +7,23 @@ const variants = {
 }
 const textParts = [
     { text: "Hi, ", isOrange: false },
-    { text: "I am ", isOrange: false, },
+    { text: "I'm ", isOrange: false, },
     { text: "Anika Alam Oyishi", isOrange: true, spacing: true, lineBreakAfter: true },
-    { text: "My work ", isOrange: false },
-    { text: "focuses on ", isOrange: false },
-    { text: "crafting ", isOrange: false },
-    { text: "Intuitive ", isOrange: true },
-    { text: "Interfaces", isOrange: true, },
-    { text: ",", isOrange: false, lineBreakAfter: true },
-    { text: "Engaging ", isOrange: true },
-    { text: "Interactions", isOrange: true },
-    { text: ", and ", isOrange: false },
-    { text: "data-driven ", isOrange: false },
-    { text: "user experiences through ", isOrange: false },
-    { text: "UX Research", isOrange: true, lineBreakBefore: false }
+    { text: "I lead ", isOrange: false },
+    { text: "UX/UI direction ", isOrange: true },
+    { text: "and make strategic design decisions ", isOrange: false },
+    { text: "that guide teams toward high-quality, user-centered", isOrange: false },
+    { text: "product experiences", isOrange: true },
+    { text: ".", isOrange: false }
+    // { text: "Intuitive ", isOrange: true },
+    // { text: "Interfaces", isOrange: true, },
+    // { text: "", isOrange: false, lineBreakAfter: true },
+    // { text: "Engaging ", isOrange: true },
+    // { text: "Interactions", isOrange: true },
+    // { text: "that guide teams toward high-quality, user-centered product experiences.", isOrange: false },
+    // { text: "data-driven ", isOrange: false },
+    // { text: "user experiences through ", isOrange: false },
+    // { text: "UX Research", isOrange: true, lineBreakBefore: false }
 ]
 
 

@@ -5,6 +5,7 @@ import AboutMe from "./components/AboutMe";
 import Socials from "./components/Socials";
 import HeroSection from "./components/HeroSection";
 import Link from "next/link";
+import LiveProjects from "./components/LiveProjects";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <p className="mb-6 iphone:mb-10 text-lg iphone:text-[40px] leading-normal font-normal text-[#BBB0B0]">Some of the <span className="text-white">Brands and Companies</span> I've collaborated with</p>
         <SeamlessLogoMarquee />
       </section>
+      <LiveProjects />
       <SelectedWorks />
       <WorkExperiences />
       <AboutMe />
